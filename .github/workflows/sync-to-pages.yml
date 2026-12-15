@@ -1,0 +1,21 @@
+name: Sinkronkan ke shafwanmakarim.github.io
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil kode terbaru dari Web-Awan
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Kirim otomatis ke shafwanmakarim.github.io
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote add target https://x-access-token:${{ secrets.SYNC_TOKEN }}@github.com/shafwanmakarim/shafwanmakarim.github.io.git
+          git push target main --force
