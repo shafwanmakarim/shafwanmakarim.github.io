@@ -142,3 +142,22 @@ test('PROFILE_INFO uses uploaded local MP4 video and YouTube parser handles Shor
   assert.equal(embedUrl, 'https://www.youtube.com/embed/ejLro0s-fG8?rel=0&playsinline=1');
   assert.equal(buildYouTubeEmbedUrl('invalid-url'), null);
 });
+
+test('featuredYouTubeUrl above footer resolves valid YouTube ID, embed URL, and localized copy', () => {
+  assert.equal(
+    PROFILE_INFO.links.featuredYouTubeUrl,
+    'https://youtu.be/niTg2QYi6QI?si=WxCvdbO0oDHyt_xw'
+  );
+  assert.equal(extractYouTubeVideoId(PROFILE_INFO.links.featuredYouTubeUrl), 'niTg2QYi6QI');
+  assert.equal(
+    buildYouTubeEmbedUrl(PROFILE_INFO.links.featuredYouTubeUrl),
+    'https://www.youtube.com/embed/niTg2QYi6QI?rel=0&playsinline=1'
+  );
+
+  for (const locale of ['id', 'en', 'ar'] as const) {
+    const fv = PORTFOLIO_TRANSLATIONS[locale].featuredVideo;
+    assert.ok(fv.kicker.length > 0);
+    assert.ok(fv.heading.length > 0);
+    assert.ok(fv.watchCta.length > 0);
+  }
+});

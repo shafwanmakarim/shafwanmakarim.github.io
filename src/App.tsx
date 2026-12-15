@@ -10,6 +10,7 @@ import { AboutSection } from './components/AboutSection';
 import { AcademicInterestsSection } from './components/AcademicInterestsSection';
 import { CertificationSection } from './components/CertificationSection';
 import { NotesAndActivitiesSection } from './components/NotesAndActivitiesSection';
+import { FeaturedVideoSection } from './components/FeaturedVideoSection';
 import { FooterSection } from './components/FooterSection';
 import { OfflineIndicator } from './components/OfflineIndicator';
 import { WhatsAppWidget } from './components/WhatsAppWidget';
@@ -25,6 +26,7 @@ export default function App() {
           <AcademicInterestsSection />
           <CertificationSection />
           <NotesAndActivitiesSection />
+          <FeaturedVideoSection />
         </main>
         <FooterSection />
         <WhatsAppWidget />

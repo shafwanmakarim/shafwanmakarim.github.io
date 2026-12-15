@@ -60,6 +60,7 @@ export const PROFILE_INFO = {
       defaultPretext:
         "Assalamu'alaikum warahmatullahi wabarakatuh, Saudara Shafwan Makarim. Saya mengunjungi portofolio akademik Anda dan ingin berdiskusi seputar Hukum Tata Negara, kajian Siyasah Syar'iyyah, atau kolaborasi proyek digital.",
     },
+    featuredYouTubeUrl: 'https://youtu.be/niTg2QYi6QI?si=WxCvdbO0oDHyt_xw',
   },
 };
 

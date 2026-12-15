@@ -124,6 +124,14 @@ export interface PortfolioCopy {
     academicFooter: string;
     doneReadingCta: string;
   };
+  featuredVideo: {
+    kicker: string;
+    heading: string;
+    description: string;
+    watchCta: string;
+    videoTitle: string;
+    captionLeft: string;
+  };
   footer: {
     kicker: string;
     heading: string;
@@ -303,6 +311,15 @@ export const PORTFOLIO_TRANSLATIONS: Record<Locale, PortfolioCopy> = {
       draftFooter: 'Draf catatan kuliah · Semester 1',
       academicFooter: 'Catatan akademik',
       doneReadingCta: 'Selesai Membaca',
+    },
+    featuredVideo: {
+      kicker: 'Video Pilihan',
+      heading: 'Dokumentasi & Tautan YouTube',
+      description:
+        'Simak tayangan video pilihan melalui tautan YouTube berikut sebelum menghubungi untuk diskusi akademik maupun kolaborasi digital.',
+      watchCta: 'Tonton di YouTube',
+      videoTitle: 'Video pilihan YouTube — Shafwan Makarim',
+      captionLeft: 'YouTube · Tautan Langsung',
     },
     footer: {
       kicker: 'Korespondensi & Diskusi',
@@ -586,6 +603,15 @@ export const PORTFOLIO_TRANSLATIONS: Record<Locale, PortfolioCopy> = {
       draftFooter: 'Lecture note draft · Semester 1',
       academicFooter: 'Academic note',
       doneReadingCta: 'Done Reading',
+    },
+    featuredVideo: {
+      kicker: 'Featured Video',
+      heading: 'YouTube Showcase & Direct Link',
+      description:
+        'Watch the featured YouTube video below or open it directly on YouTube before reaching out for academic dialogue or digital collaboration.',
+      watchCta: 'Watch on YouTube',
+      videoTitle: 'Featured YouTube video — Shafwan Makarim',
+      captionLeft: 'YouTube · Direct Link',
     },
     footer: {
       kicker: 'Correspondence & Dialogue',
@@ -872,6 +898,15 @@ export const PORTFOLIO_TRANSLATIONS: Record<Locale, PortfolioCopy> = {
       draftFooter: 'مسودة مذكرة دراسية · الفصل الأول',
       academicFooter: 'مذكرة أكاديمية',
       doneReadingCta: 'إتمام القراءة',
+    },
+    featuredVideo: {
+      kicker: 'فيديو مختار',
+      heading: 'عرض مرئي ورابط YouTube',
+      description:
+        'شاهد الفيديو المختار عبر رابط YouTube أدناه قبل التواصل للحوار الأكاديمي أو التعاون في المبادرات الرقمية.',
+      watchCta: 'المشاهدة على YouTube',
+      videoTitle: 'فيديو مختار على YouTube — صفوان مكارم',
+      captionLeft: 'YouTube · رابط مباشر',
     },
     footer: {
       kicker: 'المراسلات والحوار العلمي',
