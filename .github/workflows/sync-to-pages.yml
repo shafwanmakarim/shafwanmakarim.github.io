@@ -12,10 +12,11 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Kirim otomatis ke shafwanmakarim.github.io
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git remote add target https://x-access-token:${{ secrets.SYNC_TOKEN }}@github.com/shafwanmakarim/shafwanmakarim.github.io.git
+          git config user.name "shafwanmakarim"
+          git config user.email "shafwanmakarim@users.noreply.github.com"
+          git remote add target https://shafwanmakarim:${{ secrets.SYNC_TOKEN }}@github.com/shafwanmakarim/shafwanmakarim.github.io.git
           git push target main --force
