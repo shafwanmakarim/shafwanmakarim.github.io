@@ -12,6 +12,7 @@ permissions:
 
 jobs:
   build:
+  if: github.repository == 'shafwanmakarim/shafwanmakarim.github.io'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
