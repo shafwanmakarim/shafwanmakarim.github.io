@@ -31,6 +31,8 @@ export interface PortfolioCopy {
     openMenuLabel: string;
     closeMenuLabel: string;
     languageGroupLabel: string;
+    switchToDarkLabel: string;
+    switchToLightLabel: string;
     connectCta: string;
     connectLinkedIn: string;
     githubProfile: string;
@@ -197,6 +199,8 @@ export const PORTFOLIO_TRANSLATIONS: Record<Locale, PortfolioCopy> = {
       openMenuLabel: 'Buka menu navigasi',
       closeMenuLabel: 'Tutup menu navigasi',
       languageGroupLabel: 'Pilih bahasa',
+      switchToDarkLabel: 'Aktifkan mode gelap',
+      switchToLightLabel: 'Aktifkan mode terang',
       connectCta: 'Terhubung',
       connectLinkedIn: 'Terhubung di LinkedIn',
       githubProfile: 'GitHub Profile',
@@ -381,6 +385,8 @@ export const PORTFOLIO_TRANSLATIONS: Record<Locale, PortfolioCopy> = {
       openMenuLabel: 'Open navigation menu',
       closeMenuLabel: 'Close navigation menu',
       languageGroupLabel: 'Select language',
+      switchToDarkLabel: 'Switch to dark mode',
+      switchToLightLabel: 'Switch to light mode',
       connectCta: 'Connect',
       connectLinkedIn: 'Connect on LinkedIn',
       githubProfile: 'GitHub Profile',
@@ -676,6 +682,8 @@ export const PORTFOLIO_TRANSLATIONS: Record<Locale, PortfolioCopy> = {
       openMenuLabel: 'فتح قائمة التنقل',
       closeMenuLabel: 'إغلاق قائمة التنقل',
       languageGroupLabel: 'اختر اللغة',
+      switchToDarkLabel: 'التبديل إلى الوضع الداكن',
+      switchToLightLabel: 'التبديل إلى الوضع الفاتح',
       connectCta: 'تواصل',
       connectLinkedIn: 'تواصل عبر LinkedIn',
       githubProfile: 'ملف GitHub',

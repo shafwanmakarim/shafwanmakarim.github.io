@@ -44,9 +44,9 @@ export function WhatsAppWidget() {
           role="dialog"
           aria-modal="false"
           aria-labelledby="whatsapp-widget-title"
-          className="w-[calc(100vw-2rem)] max-w-sm overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xl"
+          className="w-[calc(100vw-2rem)] max-w-sm overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xl dark:border-[#243247] dark:bg-[#0F172A]"
         >
-          <div className="flex items-start justify-between gap-3 bg-[#0F172A] px-4 py-3.5 text-white">
+          <div className="flex items-start justify-between gap-3 bg-[#0F172A] px-4 py-3.5 text-white dark:bg-[#162033]">
             <div>
               <h2
                 id="whatsapp-widget-title"
@@ -76,7 +76,7 @@ export function WhatsAppWidget() {
             <div className="flex items-center justify-between gap-2">
               <label
                 htmlFor="wa-pretext-input"
-                className="text-xs font-semibold text-[#334155]"
+                className="text-xs font-semibold text-[#334155] dark:text-[#E2E8F0]"
               >
                 {copy.whatsappWidget.pretextLabel}
               </label>
@@ -84,7 +84,7 @@ export function WhatsAppWidget() {
                 <button
                   type="button"
                   onClick={() => setMessage(copy.whatsappWidget.defaultPretext)}
-                  className="inline-flex items-center gap-1 text-xs font-medium text-[#B45309] hover:underline"
+                  className="inline-flex items-center gap-1 text-xs font-medium text-[#B45309] hover:underline dark:text-[#F59E0B]"
                 >
                   <RotateCcw className="h-3 w-3" aria-hidden="true" />
                   <span>{copy.whatsappWidget.resetLabel}</span>
@@ -98,7 +98,7 @@ export function WhatsAppWidget() {
               value={message}
               onChange={(event) => setMessage(event.target.value)}
               placeholder={copy.whatsappWidget.placeholder}
-              className="mt-2 w-full resize-none rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] p-3 text-sm leading-relaxed text-[#0F172A] placeholder:text-[#94A3B8] focus:border-[#1D4ED8] focus:bg-white focus:outline-none"
+              className="mt-2 w-full resize-none rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] p-3 text-sm leading-relaxed text-[#0F172A] placeholder:text-[#94A3B8] focus:border-[#1D4ED8] focus:bg-white focus:outline-none dark:border-[#334155] dark:bg-[#162033] dark:text-[#F8FAFC] dark:placeholder:text-[#64748B] dark:focus:border-[#60A5FA] dark:focus:bg-[#1E293B]"
             />
 
             <a
@@ -130,7 +130,7 @@ export function WhatsAppWidget() {
             : copy.whatsappWidget.openAriaLabel
         }
         data-testid="whatsapp-widget-trigger"
-        className="inline-flex h-11 shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border border-[#0F172A] bg-[#0F172A] px-4 text-sm font-semibold text-white shadow-lg transition-colors duration-150 hover:bg-[#1E293B]"
+        className="inline-flex h-11 shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border border-[#0F172A] bg-[#0F172A] px-4 text-sm font-semibold text-white shadow-lg transition-colors duration-150 hover:bg-[#1E293B] dark:border-[#334155] dark:bg-[#162033] dark:hover:bg-[#1E293B]"
       >
         <MessageCircle className="h-4 w-4 text-[#F59E0B]" aria-hidden="true" />
         <span>{copy.whatsappWidget.triggerLabel}</span>

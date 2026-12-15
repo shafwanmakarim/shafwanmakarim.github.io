@@ -148,7 +148,7 @@ export function HeroSection() {
   return (
     <section
       id="beranda"
-      className="border-b border-[#E2E8F0] bg-[#F8FAFC] py-12 sm:py-16 lg:py-20"
+      className="border-b border-[#E2E8F0] bg-[#F8FAFC] py-12 transition-colors duration-150 dark:border-[#1E293B] dark:bg-[#0B1120] sm:py-16 lg:py-20"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
@@ -157,18 +157,18 @@ export function HeroSection() {
             <div className="mb-5 flex items-start gap-3 sm:items-center">
               <span
                 aria-hidden="true"
-                className="mt-2 h-[1.5px] w-8 shrink-0 bg-[#B45309] sm:mt-0"
+                className="mt-2 h-[1.5px] w-8 shrink-0 bg-[#B45309] dark:bg-[#F59E0B] sm:mt-0"
               />
-              <p className="text-xs font-semibold tracking-wide text-[#B45309]">
+              <p className="text-xs font-semibold tracking-wide text-[#B45309] dark:text-[#F59E0B]">
                 {copy.hero.shortKicker}
               </p>
             </div>
 
-            <h1 className="font-serif text-4xl font-semibold tracking-tight text-[#0F172A] text-balance sm:text-5xl lg:text-6xl lg:leading-[1.12]">
+            <h1 className="font-serif text-4xl font-semibold tracking-tight text-[#0F172A] text-balance dark:text-[#F8FAFC] sm:text-5xl lg:text-6xl lg:leading-[1.12]">
               {copy.hero.fullName}
             </h1>
 
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#475569] sm:text-lg">
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#475569] dark:text-[#CBD5E1] sm:text-lg">
               {copy.hero.summary}
             </p>
 
@@ -177,7 +177,7 @@ export function HeroSection() {
                 href={PROFILE_INFO.links.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-[#0F172A] px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#1E293B] sm:w-auto"
+                className="inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-[#0F172A] px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#1E293B] dark:bg-[#F8FAFC] dark:text-[#0F172A] dark:hover:bg-[#E2E8F0] sm:w-auto"
               >
                 <Linkedin className="h-4 w-4" aria-hidden="true" />
                 <span>{copy.hero.linkedinCta}</span>
@@ -191,9 +191,9 @@ export function HeroSection() {
                 href={PROFILE_INFO.links.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-[#CBD5E1] bg-white px-5 py-2.5 text-sm font-semibold text-[#0F172A] transition-colors duration-150 hover:border-[#94A3B8] hover:bg-[#F1F5F9] sm:w-auto"
+                className="inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-[#CBD5E1] bg-white px-5 py-2.5 text-sm font-semibold text-[#0F172A] transition-colors duration-150 hover:border-[#94A3B8] hover:bg-[#F1F5F9] dark:border-[#334155] dark:bg-[#131C31] dark:text-[#F1F5F9] dark:hover:border-[#475569] dark:hover:bg-[#1E293B] sm:w-auto"
               >
-                <Github className="h-4 w-4 text-[#0F172A]" aria-hidden="true" />
+                <Github className="h-4 w-4 text-[#0F172A] dark:text-[#F1F5F9]" aria-hidden="true" />
                 <span>{copy.hero.githubCta}</span>
               </a>
 
@@ -204,8 +204,8 @@ export function HeroSection() {
           {/* Kolom Media: Video Sambutan Lokal (Autoplay Bersuara Sekali Saat Dikunjungi) */}
           <div className="lg:col-span-5">
             <figure className="mx-auto w-full max-w-[320px] sm:max-w-[336px] lg:me-0 lg:ms-auto">
-              <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white p-2.5 shadow-xs">
-                <div className="relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-[#E2E8F0]">
+              <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white p-2.5 shadow-xs dark:border-[#243247] dark:bg-[#131C31]">
+                <div className="relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-[#E2E8F0] dark:bg-[#0F172A]">
                   {!videoFailed ? (
                     <>
                       <video
@@ -260,14 +260,14 @@ export function HeroSection() {
                 </div>
               </div>
 
-              <figcaption className="mt-3 flex items-center justify-between gap-2 text-xs text-[#64748B]">
+              <figcaption className="mt-3 flex items-center justify-between gap-2 text-xs text-[#64748B] dark:text-[#94A3B8]">
                 <span>{copy.hero.captionLeft}</span>
                 {hasEnded && !videoFailed ? (
                   <button
                     type="button"
                     onClick={handleReplay}
                     data-testid="hero-video-replay"
-                    className="inline-flex shrink-0 items-center gap-1 font-semibold text-[#1D4ED8] hover:underline"
+                    className="inline-flex shrink-0 items-center gap-1 font-semibold text-[#1D4ED8] hover:underline dark:text-[#60A5FA]"
                   >
                     <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                     <span>{copy.hero.replayCta}</span>
@@ -281,36 +281,36 @@ export function HeroSection() {
         </div>
 
         {/* Strip Metadata Institusional Full-Width di Bawah Hero Split */}
-        <div className="mt-12 grid grid-cols-1 gap-4 border-t border-[#E2E8F0] pt-6 text-xs text-[#475569] sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+        <div className="mt-12 grid grid-cols-1 gap-4 border-t border-[#E2E8F0] pt-6 text-xs text-[#475569] dark:border-[#1E293B] dark:text-[#CBD5E1] sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           <div>
-            <p className="font-medium text-[#64748B]">
+            <p className="font-medium text-[#64748B] dark:text-[#94A3B8]">
               {copy.hero.stats.statusLabel}
             </p>
-            <p className="mt-1 font-semibold text-[#0F172A]">
+            <p className="mt-1 font-semibold text-[#0F172A] dark:text-[#F8FAFC]">
               {copy.hero.stats.statusValue}
             </p>
           </div>
           <div>
-            <p className="font-medium text-[#64748B]">
+            <p className="font-medium text-[#64748B] dark:text-[#94A3B8]">
               {copy.hero.stats.programLabel}
             </p>
-            <p className="mt-1 font-semibold text-[#0F172A]">
+            <p className="mt-1 font-semibold text-[#0F172A] dark:text-[#F8FAFC]">
               {copy.hero.stats.programValue}
             </p>
           </div>
           <div>
-            <p className="font-medium text-[#64748B]">
+            <p className="font-medium text-[#64748B] dark:text-[#94A3B8]">
               {copy.hero.stats.facultyLabel}
             </p>
-            <p className="mt-1 font-semibold text-[#0F172A]">
+            <p className="mt-1 font-semibold text-[#0F172A] dark:text-[#F8FAFC]">
               {copy.hero.stats.facultyValue}
             </p>
           </div>
           <div>
-            <p className="font-medium text-[#64748B]">
+            <p className="font-medium text-[#64748B] dark:text-[#94A3B8]">
               {copy.hero.stats.certLabel}
             </p>
-            <p className="mt-1 font-semibold text-[#1D4ED8]">
+            <p className="mt-1 font-semibold text-[#1D4ED8] dark:text-[#60A5FA]">
               {copy.hero.stats.certValue}
             </p>
           </div>

@@ -23,6 +23,11 @@ import {
   formatReadTime,
   isValidExternalHttpsUrl,
 } from './portfolio';
+import {
+  getNextTheme,
+  isSupportedTheme,
+  resolveInitialTheme,
+} from './theme';
 
 test('filterAcademicNotes returns all notes when filter is Semua', () => {
   const result = filterAcademicNotes(ACADEMIC_NOTES, 'Semua');
@@ -159,5 +164,26 @@ test('featuredYouTubeUrl above footer resolves valid YouTube ID, embed URL, and 
     assert.ok(fv.kicker.length > 0);
     assert.ok(fv.heading.length > 0);
     assert.ok(fv.watchCta.length > 0);
+  }
+});
+
+test('theme helpers resolve initial theme, toggle cleanly, and have localized nav labels', () => {
+  assert.equal(isSupportedTheme('light'), true);
+  assert.equal(isSupportedTheme('dark'), true);
+  assert.equal(isSupportedTheme('sepia'), false);
+
+  assert.equal(resolveInitialTheme(null, null, false), 'light');
+  assert.equal(resolveInitialTheme(null, null, true), 'dark');
+  assert.equal(resolveInitialTheme('dark', null, false), 'dark');
+  assert.equal(resolveInitialTheme('dark', 'light', true), 'light');
+  assert.equal(resolveInitialTheme('light', 'dark', false), 'dark');
+
+  assert.equal(getNextTheme('light'), 'dark');
+  assert.equal(getNextTheme('dark'), 'light');
+
+  for (const locale of ['id', 'en', 'ar'] as const) {
+    const nav = PORTFOLIO_TRANSLATIONS[locale].nav;
+    assert.ok(nav.switchToDarkLabel.length > 0);
+    assert.ok(nav.switchToLightLabel.length > 0);
   }
 });

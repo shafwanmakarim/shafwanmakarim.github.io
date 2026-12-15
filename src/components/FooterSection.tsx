@@ -36,7 +36,10 @@ export function FooterSection() {
   };
 
   return (
-    <footer id="kontak" className="bg-[#0F172A] text-[#F8FAFC]">
+    <footer
+      id="kontak"
+      className="bg-[#0F172A] text-[#F8FAFC] transition-colors duration-150 dark:bg-[#070B14]"
+    >
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
           {/* Ajakan Diskusi & Kolaborasi */}

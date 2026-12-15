@@ -21,18 +21,18 @@ export function NotesAndActivitiesSection() {
   return (
     <section
       id="catatan-hukum"
-      className="border-b border-[#E2E8F0] bg-[#F8FAFC] py-16 sm:py-20"
+      className="border-b border-[#E2E8F0] bg-[#F8FAFC] py-16 transition-colors duration-150 dark:border-[#1E293B] dark:bg-[#0B1120] sm:py-20"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold tracking-wide text-[#B45309]">
+            <p className="text-xs font-semibold tracking-wide text-[#B45309] dark:text-[#F59E0B]">
               {copy.notesSection.kicker}
             </p>
-            <h2 className="mt-2 font-serif text-3xl font-semibold tracking-tight text-[#0F172A] text-balance sm:text-4xl">
+            <h2 className="mt-2 font-serif text-3xl font-semibold tracking-tight text-[#0F172A] text-balance dark:text-[#F8FAFC] sm:text-4xl">
               {copy.notesSection.heading}
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-[#475569]">
+            <p className="mt-3 text-base leading-relaxed text-[#475569] dark:text-[#CBD5E1]">
               {copy.notesSection.description}
             </p>
           </div>
@@ -41,7 +41,7 @@ export function NotesAndActivitiesSection() {
           <div
             role="group"
             aria-label={copy.notesSection.filterGroupAriaLabel}
-            className="flex flex-wrap items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-white p-1.5"
+            className="flex flex-wrap items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-white p-1.5 dark:border-[#243247] dark:bg-[#111827]"
           >
             {copy.notesSection.categories.map((category) => {
               const isActive = activeCategoryKey === category.key;
@@ -53,8 +53,8 @@ export function NotesAndActivitiesSection() {
                   aria-pressed={isActive}
                   className={`min-h-[36px] shrink-0 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-medium transition-colors duration-150 ${
                     isActive
-                      ? 'bg-[#0F172A] text-white'
-                      : 'text-[#475569] hover:bg-[#F8FAFC] hover:text-[#0F172A]'
+                      ? 'bg-[#0F172A] text-white dark:bg-[#F8FAFC] dark:text-[#0F172A]'
+                      : 'text-[#475569] hover:bg-[#F8FAFC] hover:text-[#0F172A] dark:text-[#94A3B8] dark:hover:bg-[#1E293B] dark:hover:text-white'
                   }`}
                 >
                   {category.label}
@@ -67,9 +67,9 @@ export function NotesAndActivitiesSection() {
         <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12">
           {/* Sub-Kolom 1: Aktivitas & Organisasi */}
           <div className="lg:col-span-5">
-            <div className="mb-4 flex items-center gap-2 border-b border-[#E2E8F0] pb-3">
-              <Users className="h-4 w-4 text-[#B45309]" aria-hidden="true" />
-              <h3 className="font-serif text-xl font-semibold text-[#0F172A]">
+            <div className="mb-4 flex items-center gap-2 border-b border-[#E2E8F0] pb-3 dark:border-[#1E293B]">
+              <Users className="h-4 w-4 text-[#B45309] dark:text-[#F59E0B]" aria-hidden="true" />
+              <h3 className="font-serif text-xl font-semibold text-[#0F172A] dark:text-[#F8FAFC]">
                 {copy.notesSection.activitiesHeading}
               </h3>
             </div>
@@ -78,27 +78,27 @@ export function NotesAndActivitiesSection() {
               {copy.notesSection.activities.map((activity) => (
                 <article
                   key={activity.id}
-                  className="rounded-2xl border border-[#E2E8F0] bg-white p-5 sm:p-6"
+                  className="rounded-2xl border border-[#E2E8F0] bg-white p-5 dark:border-[#243247] dark:bg-[#131C31] sm:p-6"
                 >
-                  <div className="flex flex-wrap items-center gap-2 text-xs text-[#64748B]">
+                  <div className="flex flex-wrap items-center gap-2 text-xs text-[#64748B] dark:text-[#94A3B8]">
                     <span>{activity.period}</span>
                     <span aria-hidden="true">·</span>
                     <span>{activity.institution}</span>
                   </div>
 
-                  <h4 className="mt-2 font-serif text-lg font-semibold leading-snug text-[#0F172A]">
+                  <h4 className="mt-2 font-serif text-lg font-semibold leading-snug text-[#0F172A] dark:text-[#F8FAFC]">
                     {activity.organization}
                   </h4>
 
-                  <p className="mt-1 text-xs font-medium text-[#1D4ED8]">
+                  <p className="mt-1 text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA]">
                     {activity.role}
                   </p>
 
-                  <p className="mt-3 text-sm leading-relaxed text-[#475569]">
+                  <p className="mt-3 text-sm leading-relaxed text-[#475569] dark:text-[#CBD5E1]">
                     {activity.summary}
                   </p>
 
-                  <p className="mt-4 border-t border-[#E2E8F0] pt-3 text-xs text-[#64748B]">
+                  <p className="mt-4 border-t border-[#E2E8F0] pt-3 text-xs text-[#64748B] dark:border-[#243247] dark:text-[#94A3B8]">
                     {activity.statusLabel}
                   </p>
                 </article>
@@ -108,21 +108,21 @@ export function NotesAndActivitiesSection() {
 
           {/* Sub-Kolom 2: Catatan Hukum & Ulasan Buku */}
           <div className="lg:col-span-7">
-            <div className="mb-4 flex items-center justify-between border-b border-[#E2E8F0] pb-3">
+            <div className="mb-4 flex items-center justify-between border-b border-[#E2E8F0] pb-3 dark:border-[#1E293B]">
               <div className="flex items-center gap-2">
-                <BookOpen className="h-4 w-4 text-[#1D4ED8]" aria-hidden="true" />
-                <h3 className="font-serif text-xl font-semibold text-[#0F172A]">
+                <BookOpen className="h-4 w-4 text-[#1D4ED8] dark:text-[#60A5FA]" aria-hidden="true" />
+                <h3 className="font-serif text-xl font-semibold text-[#0F172A] dark:text-[#F8FAFC]">
                   {copy.notesSection.notesHeading}
                 </h3>
               </div>
-              <span className="font-mono text-xs tabular-nums text-[#64748B]">
+              <span className="font-mono text-xs tabular-nums text-[#64748B] dark:text-[#94A3B8]">
                 {formatNoteCountLocalized(visibleNotes.length, locale)}
               </span>
             </div>
 
             {visibleNotes.length === 0 ? (
-              <div className="rounded-2xl border border-[#E2E8F0] bg-white p-8 text-center">
-                <p className="text-sm text-[#475569]">
+              <div className="rounded-2xl border border-[#E2E8F0] bg-white p-8 text-center dark:border-[#243247] dark:bg-[#131C31]">
+                <p className="text-sm text-[#475569] dark:text-[#CBD5E1]">
                   {copy.notesSection.emptyState}
                 </p>
               </div>
@@ -131,10 +131,10 @@ export function NotesAndActivitiesSection() {
                 {visibleNotes.map((note) => (
                   <article
                     key={note.id}
-                    className="rounded-2xl border border-[#E2E8F0] bg-white p-5 transition-colors duration-150 hover:border-[#CBD5E1] sm:p-6"
+                    className="rounded-2xl border border-[#E2E8F0] bg-white p-5 transition-colors duration-150 hover:border-[#CBD5E1] dark:border-[#243247] dark:bg-[#131C31] dark:hover:border-[#334155] sm:p-6"
                   >
-                    <div className="flex flex-wrap items-center gap-2 text-xs text-[#64748B]">
-                      <span className="font-semibold text-[#B45309]">
+                    <div className="flex flex-wrap items-center gap-2 text-xs text-[#64748B] dark:text-[#94A3B8]">
+                      <span className="font-semibold text-[#B45309] dark:text-[#F59E0B]">
                         {note.categoryLabel}
                       </span>
                       <span aria-hidden="true">·</span>
@@ -143,16 +143,16 @@ export function NotesAndActivitiesSection() {
                       <span>{formatReadTimeLocalized(note.readTimeMinutes, locale)}</span>
                     </div>
 
-                    <h4 className="mt-2 font-serif text-xl font-semibold leading-snug text-[#0F172A]">
+                    <h4 className="mt-2 font-serif text-xl font-semibold leading-snug text-[#0F172A] dark:text-[#F8FAFC]">
                       {note.title}
                     </h4>
 
-                    <p className="mt-2.5 text-sm leading-relaxed text-[#475569]">
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#475569] dark:text-[#CBD5E1]">
                       {note.excerpt}
                     </p>
 
-                    <div className="mt-4 flex items-center justify-between border-t border-[#E2E8F0] pt-3.5">
-                      <span className="text-xs text-[#64748B]">
+                    <div className="mt-4 flex items-center justify-between border-t border-[#E2E8F0] pt-3.5 dark:border-[#243247]">
+                      <span className="text-xs text-[#64748B] dark:text-[#94A3B8]">
                         {copy.notesSection.draftLabel}
                       </span>
 
@@ -160,7 +160,7 @@ export function NotesAndActivitiesSection() {
                         type="button"
                         onClick={() => setSelectedNoteId(note.id)}
                         aria-label={`${copy.notesSection.readNoteAriaPrefix}: ${note.title}`}
-                        className="inline-flex min-h-[36px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold text-[#0F172A] transition-colors hover:bg-[#F1F5F9]"
+                        className="inline-flex min-h-[36px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold text-[#0F172A] transition-colors hover:bg-[#F1F5F9] dark:text-[#F8FAFC] dark:hover:bg-[#1E293B]"
                       >
                         <span>{copy.notesSection.readNoteCta}</span>
                         <ArrowRight

@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
@@ -21,6 +22,12 @@
     color: #0F172A;
   }
 
+  html.dark {
+    color-scheme: dark;
+    background-color: #0B1120;
+    color: #F1F5F9;
+  }
+
   html[lang="ar"] {
     --font-serif: "Amiri", "Playfair Display", Georgia, serif;
     --font-sans: "IBM Plex Sans Arabic", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
@@ -34,6 +41,10 @@
   :focus-visible {
     outline: 2px solid #1D4ED8;
     outline-offset: 2px;
+  }
+
+  html.dark :focus-visible {
+    outline-color: #60A5FA;
   }
 }
 
